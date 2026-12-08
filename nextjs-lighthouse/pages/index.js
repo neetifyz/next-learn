@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { useState } from 'react';
 import Head from 'next/head';
 
@@ -34,7 +35,7 @@ export default function Start({ countries }) {
         </h1>
 
         <div className={styles.heroImage}>
-          <img src="large-image.jpg" alt="Large Image" />
+          <Image src="/large-image.jpg" alt="Large Image" width={3048} height={2024} />
         </div>
 
         <div>
@@ -92,7 +93,7 @@ export default function Start({ countries }) {
         >
           Powered by
           <span className={styles.logo}>
-            <img src="/vercel.svg" alt="Vercel Logo" />
+            <Image src="/vercel.svg" alt="Vercel Logo" width={72} height={16}/>
           </span>
         </a>
       </footer>
